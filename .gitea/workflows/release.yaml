@@ -14,7 +14,7 @@ concurrency:
 jobs:
   build:
     if: ${{ github.event_name == 'create' && github.event.ref_type == 'tag' && github.event.ref == github.ref && startsWith(github.ref, 'refs/tags/v') }}
-    uses: self:KofTwentyTwo/platform-ci/.gitea/workflows/go.yaml@ef28f955d3a47389d0608509109ced9b1abd30b9
+    uses: self:KofTwentyTwo/platform-ci/.gitea/workflows/go.yaml@kof-release-v1
     with:
       runner: linux-small
       packaging: go-cross
